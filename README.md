@@ -2,7 +2,7 @@
 
 # Michael Arrant
 
-**Electrical engineer · Computer science graduate student · Independent AI researcher**
+**Electrical Engineer · Computer Science Graduate Student · Independent AI Researcher**
 
 I have seven years of semiconductor validation and systems engineering experience and am pursuing a Master of Computer Science at Texas A&M University. My independent research connects physical systems, computer vision, reinforcement learning, and quantitative engineering validation.
 
