@@ -4,8 +4,15 @@
 
 **Electrical Engineer · Computer Science Graduate Student · Independent AI Researcher**
 
-I have seven years of semiconductor validation and systems engineering experience and am pursuing a Master of Computer Science at Texas A&M University. My independent research connects physical systems, computer vision, reinforcement learning, and quantitative engineering validation.
+I have seven years of semiconductor validation and systems engineering experience, with a Bachelor of Science in Electrical Engineering from Texas Tech University, and am currently pursuing a Master of Computer Science at Texas A&M University.
 
+My professional background spans brushless DC motor drivers, gallium nitride (GaN) power electronics, functional safety, radiation-tolerant semiconductor devices, and automated hardware validation. I currently work within Custom Power Products, focusing on silicon validation and characterization of custom Battery Management System (BMS) integrated circuits.
+
+Throughout my career, I have led device characterization and system-level validation efforts, developed Python-based automated test platforms, and collaborated with multidisciplinary teams across integrated circuit design, systems engineering, design verification, and applications engineering. My experience encompasses both hardware and software development, experimental design, quantitative performance analysis, and complex system debugging.
+
+My academic and independent research interests lie at the intersection of physical systems, computer vision, deep learning, reinforcement learning, robotics, and autonomous systems. I am particularly interested in applying rigorous engineering validation methodologies to intelligent systems, with an emphasis on quantitative performance evaluation, robustness, failure analysis, and real-world applicability.
+
+My long-term focus is on bridging the gap between traditional electrical engineering and artificial intelligence to develop intelligent systems that can perceive, reason, and operate reliably in complex physical environments.
 ## Featured projects
 
 <a href="https://github.com/HiHammy/DriveScene_V1"><img src="assets/drivescene-v1.jpg" alt="Actual DriveScene V1 multi-object tracking output with annotated vehicle identities" width="310" align="right"></a>
