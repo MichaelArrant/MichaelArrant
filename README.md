@@ -1,4 +1,4 @@
-![Computer vision, deep reinforcement learning and robotics research](assets/banner.jpg)
+![Computer vision: V1 complete, V2 public release pending; deep reinforcement learning: research complete; robotics and embodied AI: planned, experiments pending](assets/banner.jpg)
 
 # Michael Arrant
 
@@ -19,7 +19,7 @@ My long-term focus is on bridging the gap between traditional electrical enginee
 
 ### [DriveScene V1 — Computer vision](https://github.com/HiHammy/DriveScene_V1)
 
-Camera-based driving perception using object detection, multi-object tracking, and road and lane semantic segmentation. Evaluates model performance and investigates failure cases using real-world driving data.
+**Research complete.** Camera-based driving perception using object detection, multi-object tracking, and road and lane semantic segmentation. Evaluates model performance and investigates failure cases using real-world driving data.
 
 [Technical report](https://github.com/HiHammy/DriveScene_V1/blob/main/docs/V1/DriveScene_V1_FinalReport.pdf) · [Visual gallery](https://github.com/HiHammy/DriveScene_V1/blob/main/docs/V1/Visuals.md) · [Video](https://www.youtube.com/watch?v=-aNRKurDHWU)
 
@@ -31,7 +31,7 @@ Camera-based driving perception using object detection, multi-object tracking, a
 
 ### [MetaDrive-RL — Deep reinforcement learning](https://github.com/HiHammy/MetaDrive-RL)
 
-Joint research with Sophie Jones testing the robustness of simulated driving policies when selected observations become temporarily unavailable. Compares PPO, dropout-aware PPO, and recurrent PPO.
+**Research complete.** Joint research with Sophie Jones testing the robustness of simulated driving policies when selected observations become temporarily unavailable. Compares PPO, dropout-aware PPO, and recurrent PPO.
 
 [Technical report](https://github.com/HiHammy/MetaDrive-RL/blob/main/docs/reports/Final%20Project%20Arrant%20and%20Jones.pdf) · [Visual gallery](https://github.com/HiHammy/MetaDrive-RL/blob/main/docs/Visuals.md) · [Video](https://www.youtube.com/watch?v=Cj8V-b_x1pM)
 
@@ -43,7 +43,7 @@ Joint research with Sophie Jones testing the robustness of simulated driving pol
 
 ### [Project Telos — Robotics & embodied AI](https://github.com/HiHammy/Project-Telos)
 
-**Planned research.** Investigates how finite actuator bandwidth affects reinforcement-learning-based humanoid locomotion and whether training under modeled constraints improves robustness. The initial approach is MuJoCo simulation and Soft Actor-Critic (SAC).
+**Planned research; experiments pending.** Will investigate how finite actuator bandwidth affects reinforcement-learning-based humanoid locomotion and whether training under modeled constraints improves robustness. The initial approach is MuJoCo simulation and Soft Actor-Critic (SAC).
 
 [Project outline](https://github.com/HiHammy/Project-Telos/blob/main/docs/Project_Telos_Outline_Rev_0.3.pdf)
 
