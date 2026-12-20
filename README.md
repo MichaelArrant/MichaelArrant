@@ -6,11 +6,11 @@
 
 I have seven years of semiconductor validation and systems engineering experience, with a Bachelor of Science in Electrical Engineering from Texas Tech University, and am currently pursuing a Master of Computer Science at Texas A&M University.
 
-My professional background spans silicon characterization and system-level validation of brushless DC motor drivers, mid- and high-voltage gallium nitride (GaN) power electronics, functional-safety devices, and radiation-tolerant semiconductors. I currently lead validation and characterization of custom battery management ICs within Custom Power Products, supporting multi-year product development programs.
+My professional background spans brushless DC motor drivers, mid- and high-voltage gallium nitride (GaN) power electronics, functional-safety devices, and radiation-tolerant semiconductors. I currently lead silicon validation and characterization of custom battery management ICs within Custom Power Products, supporting multi-year product development programs.
 
-Throughout my career, I have led device characterization and system-level validation efforts, developed Python-based automated test platforms, and collaborated with multidisciplinary teams across integrated circuit design, systems engineering, design verification, and applications engineering. My experience encompasses both hardware and software development, experimental design, quantitative performance analysis, and complex system debugging.
+Throughout my career, I have developed custom hardware and automated test infrastructure, performed complex silicon and system-level debugging, and collaborated with multidisciplinary teams across integrated circuit design, systems engineering, design verification, applications engineering, and external customer engineering. My experience also includes conducted EMI characterization, radiation testing, and failure-mode analysis.
 
-My academic and independent research interests lie at the intersection of physical systems, computer vision, deep learning, reinforcement learning, robotics, and autonomous systems. I am particularly interested in applying rigorous engineering validation methodologies to intelligent systems, with an emphasis on quantitative performance evaluation, robustness, failure analysis, and real-world applicability.
+My academic and independent research focuses on computer vision, deep reinforcement learning, robotics, and autonomous systems. I am particularly interested in applying rigorous engineering validation methodologies to intelligent systems, emphasizing experimental design, quantitative performance evaluation, robustness, and failure analysis.
 
 ## Featured projects
 
