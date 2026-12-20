@@ -1,6 +1,6 @@
 ![Computer vision: V1 complete, V2 public release pending; deep reinforcement learning: research complete; robotics and embodied AI: planned, experiments pending](assets/banner.jpg)
 
-# Michael Arrant
+# About Me
 
 **Electrical Engineer · Computer Science Graduate Student · Independent AI Researcher**
 
