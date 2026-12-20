@@ -12,7 +12,6 @@ Throughout my career, I have led device characterization and system-level valida
 
 My academic and independent research interests lie at the intersection of physical systems, computer vision, deep learning, reinforcement learning, robotics, and autonomous systems. I am particularly interested in applying rigorous engineering validation methodologies to intelligent systems, with an emphasis on quantitative performance evaluation, robustness, failure analysis, and real-world applicability.
 
-My long-term focus is on bridging the gap between traditional electrical engineering and artificial intelligence to develop intelligent systems that can perceive, reason, and operate reliably in complex physical environments.
 ## Featured projects
 
 <a href="https://github.com/HiHammy/DriveScene_V1"><img src="assets/drivescene-v1.jpg" alt="Actual DriveScene V1 multi-object tracking output with annotated vehicle identities" width="310" align="right"></a>
