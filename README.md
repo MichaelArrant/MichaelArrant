@@ -6,7 +6,7 @@
 
 I have seven years of semiconductor validation and systems engineering experience, with a Bachelor of Science in Electrical Engineering from Texas Tech University, and am currently pursuing a Master of Computer Science at Texas A&M University.
 
-My professional background spans brushless DC motor drivers, gallium nitride (GaN) power electronics, functional safety, radiation-tolerant semiconductor devices, and automated hardware validation. I currently work within Custom Power Products, focusing on silicon validation and characterization of custom Battery Management System (BMS) integrated circuits.
+My professional background spans silicon characterization and system-level validation of brushless DC motor drivers, mid- and high-voltage gallium nitride (GaN) power electronics, functional-safety devices, and radiation-tolerant semiconductors. I currently lead validation and characterization of custom battery management ICs within Custom Power Products, supporting multi-year product development programs.
 
 Throughout my career, I have led device characterization and system-level validation efforts, developed Python-based automated test platforms, and collaborated with multidisciplinary teams across integrated circuit design, systems engineering, design verification, and applications engineering. My experience encompasses both hardware and software development, experimental design, quantitative performance analysis, and complex system debugging.
 
