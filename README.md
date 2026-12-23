@@ -18,7 +18,7 @@ My academic and independent research focuses on computer vision, deep reinforcem
 
 ### [DriveScene V2 — Camera-centric perception research](https://github.com/MichaelArrant/DriveScene_V2)
 
-**Research publicly available.** Extends DriveScene V1 with semantic segmentation, metric geometry, occupancy, temporal tracking, trajectory forecasting and uncertainty, using BDD100K, nuScenes, CARLA and real-vehicle transfer diagnostics. Documents 11 research phases with quantitative evaluation, trade-offs and limitations; final integration remains unfinished.
+**Research complete.** Extends DriveScene V1 with semantic segmentation, metric geometry, occupancy, temporal tracking, trajectory forecasting and uncertainty, using BDD100K, nuScenes, CARLA and real-vehicle transfer diagnostics. Documents 11 research phases with quantitative evaluation, trade-offs and limitations; final integration remains unfinished.
 
 [Research repository](https://github.com/MichaelArrant/DriveScene_V2) · [Technical reports](https://github.com/MichaelArrant/DriveScene_V2#research-phases-and-reports) · [Visual gallery](https://github.com/MichaelArrant/DriveScene_V2/blob/main/docs/VISUALS.md)
 
@@ -28,7 +28,7 @@ My academic and independent research focuses on computer vision, deep reinforcem
 
 <a href="https://github.com/HiHammy/DriveScene_V1"><img src="assets/drivescene-v1.jpg" alt="Actual DriveScene V1 multi-object tracking output with annotated vehicle identities" width="310" align="right"></a>
 
-### [DriveScene V1 — Computer vision](https://github.com/HiHammy/DriveScene_V1)
+### [DriveScene V1 — Object detection & tracking](https://github.com/HiHammy/DriveScene_V1)
 
 **Research complete.** Camera-based driving perception using object detection, multi-object tracking, and road and lane semantic segmentation. Evaluates model performance and investigates failure cases using real-world driving data.
 
@@ -54,7 +54,7 @@ My academic and independent research focuses on computer vision, deep reinforcem
 
 ### [Project Telos — Robotics & embodied AI](https://github.com/HiHammy/Project-Telos)
 
-**Planned research; experiments pending.** Will investigate how finite actuator bandwidth affects reinforcement-learning-based humanoid locomotion and whether training under modeled constraints improves robustness. The initial approach is MuJoCo simulation and Soft Actor-Critic (SAC).
+**Research in progress.** Will investigate how finite actuator bandwidth affects reinforcement-learning-based humanoid locomotion and whether training under modeled constraints improves robustness. The initial approach is MuJoCo simulation and Soft Actor-Critic (SAC).
 
 [Project outline](https://github.com/HiHammy/Project-Telos/blob/main/docs/Project_Telos_Outline_Rev_0.3.pdf)
 
