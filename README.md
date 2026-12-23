@@ -1,4 +1,4 @@
-![Computer vision: V1 and V2 research complete; deep reinforcement learning: research complete; robotics and embodied AI: research in progress](assets/banner.jpg)
+<p align="center"><a href="https://github.com/MichaelArrant/DriveScene_V2"><img src="assets/banner-computer-vision.png" width="33%" alt="Computer vision: V1 and V2 research complete — open DriveScene V2"></a><a href="https://github.com/MichaelArrant/MetaDrive-RL"><img src="assets/banner-deep-reinforcement-learning.png" width="33%" alt="Deep reinforcement learning: research complete — open MetaDrive-RL"></a><a href="https://github.com/MichaelArrant/Project-Telos"><img src="assets/banner-robotics-embodied-ai.png" width="33%" alt="Robotics and embodied AI: research in progress — open Project Telos"></a></p>
 
 # About Me
 
