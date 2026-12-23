@@ -1,4 +1,4 @@
-![Computer vision: V1 complete, V2 public release pending; deep reinforcement learning: research complete; robotics and embodied AI: planned, experiments pending](assets/banner.jpg)
+![Computer vision: V1 complete, V2 public release pending; deep reinforcement learning: research complete; robotics and embodied AI: research in progress](assets/banner.jpg)
 
 # About Me
 
