@@ -1,4 +1,4 @@
-![Computer vision: V1 complete, V2 public release pending; deep reinforcement learning: research complete; robotics and embodied AI: research in progress](assets/banner.jpg)
+![Computer vision: V1 and V2 research complete; deep reinforcement learning: research complete; robotics and embodied AI: research in progress](assets/banner.jpg)
 
 # About Me
 
@@ -13,6 +13,18 @@ Throughout my career, I have developed custom hardware and automated test infras
 My academic and independent research focuses on computer vision, deep reinforcement learning, robotics, and autonomous systems. I am particularly interested in applying rigorous engineering validation methodologies to intelligent systems, emphasizing experimental design, quantitative performance evaluation, robustness, and failure analysis.
 
 ## Featured projects
+
+<a href="https://github.com/MichaelArrant/DriveScene_V2"><img src="assets/drivescene-v2.jpg" alt="DriveScene V2 concept illustration of camera-based scene perception and digital world representation" width="310" align="right"></a>
+
+### [DriveScene V2 — Camera-centric perception research](https://github.com/MichaelArrant/DriveScene_V2)
+
+**Research publicly available.** Extends DriveScene V1 with semantic segmentation, metric geometry, occupancy, temporal tracking, trajectory forecasting and uncertainty, using BDD100K, nuScenes, CARLA and real-vehicle transfer diagnostics. Documents 11 research phases with quantitative evaluation, trade-offs and limitations; final integration remains unfinished.
+
+[Research repository](https://github.com/MichaelArrant/DriveScene_V2) · [Technical reports](https://github.com/MichaelArrant/DriveScene_V2#research-phases-and-reports) · [Visual gallery](https://github.com/MichaelArrant/DriveScene_V2/blob/main/docs/VISUALS.md)
+
+<br clear="all">
+
+---
 
 <a href="https://github.com/HiHammy/DriveScene_V1"><img src="assets/drivescene-v1.jpg" alt="Actual DriveScene V1 multi-object tracking output with annotated vehicle identities" width="310" align="right"></a>
 
